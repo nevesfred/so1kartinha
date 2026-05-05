@@ -1,0 +1,545 @@
+{
+  "Navbar": {
+    "advertise": "List space",
+    "listings": "Listings",
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "verifiedBadge": "Verified",
+    "myProfile": "My profile",
+    "backoffice": "Backoffice",
+    "signOut": "Sign out"
+  },
+  "Common": {
+    "language": "Language",
+    "loading": "Loading...",
+    "portuguese": "Português",
+    "english": "English"
+  },
+  "LandingMeta": {
+    "title": "so1kartinha — Your extra luggage space is worth money",
+    "description": "List the free kilos in your luggage and get direct messages from people who need to send something to your destination."
+  },
+  "Hero": {
+    "badge": "Luggage space marketplace",
+    "title_part1": "Your extra luggage space",
+    "title_highlight": "carries morabeza home.",
+    "subtitle": "Got free kilos in your bag? Need someone to take a package? You're in the right place. Posting is free — you sort the rest directly, with no middlemen.",
+    "cta_primary": "Browse listings",
+    "cta_secondary": "Post for free",
+    "logo_alt": "so1kartinha",
+    "preview_label": "Featured listings",
+    "sample_cards": [
+      { "route": "Lisboa → Praia", "details": "Jun 15 · 8 kg available", "price": "€4.00/kg" },
+      { "route": "Boston → Mindelo", "details": "Jun 22 · 5 kg available", "price": "€5.00/kg" },
+      { "route": "Rotterdam → Sal", "details": "Jun 30 · 12 kg available", "price": "€3.50/kg" }
+    ]
+  },
+  "Culture": {
+    "eyebrow": "Diaspora tradition",
+    "title": "The suitcase that links the islands to the world",
+    "paragraphs": [
+      "For generations, Cape Verdeans have sent packages in the suitcases of friends and family who travel — beans and corn, goat cheese, grogue, gifts and mantenhas that don't fit in an envelope. Those with extra space help those who need to send.",
+      "so1kartinha digitises that practice. Instead of asking the family WhatsApp group or after Sunday mass, you find here whoever is travelling — between Praia, Mindelo, Sal, Lisbon, Boston, Rotterdam or Paris."
+    ],
+    "diasporaStat": {
+      "value": "~1M",
+      "label": "Cape Verdeans live abroad — almost double the population of the islands."
+    },
+    "items": [
+      {
+        "title": "Beans & corn",
+        "description": "The ingredients an aunt in São Vicente packs into the cousin's suitcase headed to Lisbon."
+      },
+      {
+        "title": "Grogue & goat cheese",
+        "description": "From Fogo island straight onto a dinner table in Boston or Rotterdam."
+      },
+      {
+        "title": "Mantenhas & gifts",
+        "description": "Dad's birthday, the granddaughter's baptism — packages that have to arrive."
+      }
+    ]
+  },
+  "TrustStrip": {
+    "title": "What's included",
+    "items": [
+      { "icon": "verified", "label": "Verified identity" },
+      { "icon": "contact", "label": "Direct contact" },
+      { "icon": "photos", "label": "Up to 5 photos" },
+      { "icon": "filters", "label": "Route & date filters" },
+      { "icon": "free", "label": "Free to publish" }
+    ]
+  },
+  "LogoSpinner": {
+    "label": "Loading"
+  },
+  "HowItWorks": {
+    "title": "How it works",
+    "subtitle": "In three steps your listing is live and getting offers.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Post your trip",
+        "description": "Set the origin, destination, dates, how many kilos you have available and your price per kg. Pay a single listing fee."
+      },
+      {
+        "number": "02",
+        "title": "Get direct messages",
+        "description": "Anyone who needs space on your route reaches out via the channel you chose — WhatsApp, email, Instagram or phone."
+      },
+      {
+        "number": "03",
+        "title": "Sort it out between you",
+        "description": "Work out the details outside the app. No middlemen, no commission per transaction — the money goes straight to you."
+      }
+    ]
+  },
+  "ForWho": {
+    "title": "Who is it for?",
+    "subtitle": "Two sides of the same ticket — and the same community.",
+    "traveler": {
+      "title": "For travellers",
+      "tagline": "Heading to Cape Verde? Coming to Portugal? Make those spare kilos count.",
+      "description": "Got free kilos in your luggage and want to make money from them? Post your trip at the price you want — it's free. Every message you receive is money in your pocket, with no commission.",
+      "bullets": [
+        "Posting is free · no fees",
+        "Set your own price per kg",
+        "Up to 5 photos per listing",
+        "Direct contact: WhatsApp, Instagram, email or phone",
+        "Verified identity badge"
+      ]
+    },
+    "sender": {
+      "title": "For people who need space",
+      "tagline": "Family living abroad? Send mantenhas with someone already on their way.",
+      "description": "Need to send a package — beans, cheese, gifts, clothes — and the post is expensive or slow? Find someone already on that route and arrange it directly.",
+      "bullets": [
+        "Filter by route, date and kg available",
+        "Contact the traveller on the channel they prefer",
+        "Listings from travellers with verified identity",
+        "Typically cheaper than postal shipping",
+        "Looking yourself for a traveller? Post too — it's free"
+      ]
+    }
+  },
+  "Faq": {
+    "title": "Frequently asked questions",
+    "subtitle": "Everything you need to know before getting started.",
+    "items": [
+      {
+        "q": "Is it safe to send things with a stranger?",
+        "a": "so1kartinha is a contacts marketplace — we don't guarantee or supervise transactions. We recommend that you arrange in person to hand over/receive goods, that you don't send high-value items without prior agreement, and that you use common sense. As with other peer-to-peer platforms, trust is built through verified profiles and reputation."
+      },
+      {
+        "q": "How does payment work between the parties?",
+        "a": "Payment between the traveller and sender is arranged directly between you, outside the app — Revolut, Bizum, cash, bank transfer. so1kartinha doesn't process or hold any payment for that transaction. The only fee we charge is the listing fee, paid by the traveller."
+      },
+      {
+        "q": "How do the traveller and sender contact each other?",
+        "a": "The traveller chooses the contact channels when posting the listing — it can be WhatsApp, email, Instagram or phone. Anyone who needs space sees those contacts on the listing and reaches out directly. There are no internal messages on the platform."
+      },
+      {
+        "q": "What happens if the trip is cancelled?",
+        "a": "If your trip is cancelled or the dates change, you should update or delete your listing. The listing fee is paid and non-refundable — it only serves to keep the listing active. Any arrangement with the sender must be handled directly between you."
+      },
+      {
+        "q": "Can I post a trip without an account?",
+        "a": "No. To publish a listing you need to create a free account, which lets us tie the listing to a profile and ensure a minimum level of accountability. Browsing listings and exploring available routes doesn't require signing up."
+      }
+    ]
+  },
+  "CtaFooter": {
+    "title": "Ready to start?",
+    "subtitle": "Post your next trip and start getting messages today. Or explore the listings already available.",
+    "cta_primary": "Post a trip",
+    "cta_secondary": "Browse listings",
+    "copyright": "© 2026 so1kartinha. All rights reserved.",
+    "footer_link": "Browse listings →"
+  },
+  "Login": {
+    "title": "Sign in",
+    "subtitle": "Welcome back.",
+    "just_signed_up": "Account created. Confirm your email if prompted, then sign in.",
+    "oauth_error": "We couldn't sign you in. Please try again.",
+    "email_label": "Email",
+    "password_label": "Password",
+    "submit": "Sign in",
+    "submitting": "Signing in...",
+    "no_account": "Don't have an account?",
+    "create_one": "Create one"
+  },
+  "OAuth": {
+    "or_continue_with": "Or continue with",
+    "continue_google": "Continue with Google",
+    "continue_facebook": "Continue with Facebook",
+    "continue_apple": "Continue with Apple"
+  },
+  "Signup": {
+    "title": "Create account",
+    "subtitle": "List space in your luggage or contact someone who is.",
+    "name_label": "Name",
+    "email_label": "Email",
+    "password_label": "Password",
+    "password_hint": "Minimum 8 characters.",
+    "submit": "Create account",
+    "submitting": "Creating...",
+    "have_account": "Already have an account?",
+    "sign_in": "Sign in"
+  },
+  "Profile": {
+    "no_name": "No name",
+    "verified": "Verified",
+    "not_verified_title": "Account not verified",
+    "not_verified_description": "Verify your identity to build trust with buyers.",
+    "verify_identity": "Verify identity",
+    "edit_profile_title": "Edit profile",
+    "edit_profile_description": "Name, photo, bio and preferred contacts.",
+    "email_title": "Email",
+    "email_description": "Change your account email. Confirmation required.",
+    "password_title": "Password",
+    "password_description": "Asks for the current password before setting a new one.",
+    "my_listings": "My listings",
+    "advertise_now": "List now",
+    "no_listings": "You don't have any published listings yet.",
+    "create_first_listing": "Create my first listing",
+    "kg_available": "{kg} kg available",
+    "kg_needed": "{kg} kg needed",
+    "seekingTraveler": "Seeking traveller",
+    "session_title": "Session",
+    "session_description": "Signed in as {email}",
+    "sign_out": "Sign out"
+  },
+  "ProfileForm": {
+    "change_photo_title": "Change photo",
+    "change": "Change",
+    "photo_label": "Profile photo",
+    "photo_hint": "JPEG, PNG or WebP · max. 5 MB",
+    "remove_selection": "Remove selection",
+    "name_label": "Display name",
+    "name_placeholder": "Your name",
+    "bio_label": "Bio",
+    "bio_placeholder": "Tell us a bit about yourself — do you travel often? regular routes?",
+    "bio_hint": "Max. 500 characters.",
+    "phone_placeholder": "912 345 678",
+    "optional": "(optional)",
+    "contact_label": "Preferred contact (optional)",
+    "contact_hint": "Pre-fills the contact when you create a listing.",
+    "channel_placeholder": "Channel",
+    "channel_whatsapp": "WhatsApp",
+    "channel_email": "Email",
+    "channel_instagram": "Instagram",
+    "channel_phone": "Phone",
+    "channel_facebook": "Facebook",
+    "contact_value_placeholder": "Number, email or Instagram @",
+    "saved_ok": "Profile updated successfully.",
+    "save": "Save",
+    "saving": "Saving…"
+  },
+  "EmailForm": {
+    "current_email_label": "Current email",
+    "new_email_label": "New email",
+    "new_email_placeholder": "new@email.com",
+    "hint": "You'll receive a confirmation link at the new email. The change only takes effect after you confirm.",
+    "ok_message": "Check the new email to confirm the change.",
+    "submit": "Change email",
+    "submitting": "Sending…"
+  },
+  "PasswordForm": {
+    "current_password_label": "Current password",
+    "new_password_label": "New password",
+    "new_password_hint": "Minimum 8 characters.",
+    "confirm_password_label": "Confirm new password",
+    "ok_message": "Password updated successfully.",
+    "submit": "Change password",
+    "submitting": "Saving…"
+  },
+  "Verification": {
+    "meta_title": "Verify identity — so1kartinha",
+    "back_to_profile": "Back to profile",
+    "title": "Verify identity",
+    "subtitle": "Submit an identification document. Once approved, your listings show a verified badge.",
+    "submitted_banner": "✓ Document submitted. We'll review it shortly.",
+    "status_approved": "Identity verified",
+    "status_pending": "Under review",
+    "status_rejected": "Request rejected",
+    "submitted_on": "submitted on {date}",
+    "reviewed_on": "reviewed on {date}",
+    "reason_label": "Reason: ",
+    "pending_message": "We'll review your request. You'll get feedback once it's been reviewed.",
+    "approved_message_prefix": "Your listings already show the badge",
+    "approved_badge_word": "Verified",
+    "approved_message_suffix": ".",
+    "submit_new": "Submit a new document",
+    "submit_document": "Submit document",
+    "doc_national_id": "National ID card",
+    "doc_passport": "Passport",
+    "doc_drivers_license": "Driver's license",
+    "doc_other": "Other document"
+  },
+  "VerificationForm": {
+    "document_type_label": "Document type",
+    "doc_national_id": "National ID card",
+    "doc_passport": "Passport",
+    "doc_drivers_license": "Driver's license",
+    "doc_other": "Other",
+    "document_label": "Document (photo or PDF)",
+    "document_hint": "We accept JPG, PNG, WebP or PDF up to 10 MB.",
+    "privacy_prefix": "The file stays in a private bucket. Only you and an administrator can access it. Once approved, you'll get the badge",
+    "verified_word": "Verified",
+    "privacy_suffix": " on your listings.",
+    "submit": "Submit for review",
+    "submitting": "Submitting..."
+  },
+  "ListingStatus": {
+    "pending_payment": "Awaiting payment",
+    "active": "Active",
+    "expired": "Expired",
+    "cancelled": "Cancelled"
+  },
+  "AuthMessages": {
+    "invalid_email": "Invalid email",
+    "password_min_8": "Password must be at least 8 characters",
+    "name_too_short": "Name too short",
+    "name_too_long": "Name too long",
+    "invalid_data": "Invalid data",
+    "invalid_credentials": "Wrong email or password",
+    "name_min_2": "Name must be at least 2 characters",
+    "name_max_60": "Name cannot be longer than 60 characters",
+    "bio_max_500": "Bio cannot be longer than 500 characters",
+    "contact_value_too_long": "Contact value too long",
+    "contact_pair_required": "For preferred contact, choose the channel and fill in the value.",
+    "invalid_image_format": "Invalid image format. Use JPEG, PNG or WebP.",
+    "image_too_large": "Image cannot be larger than 5 MB.",
+    "avatar_upload_error": "Error uploading the image. Please try again.",
+    "profile_save_error": "Error saving the profile. Please try again.",
+    "current_password_required": "Enter the current password",
+    "new_password_min_8": "The new password must be at least 8 characters",
+    "passwords_dont_match": "Passwords don't match",
+    "no_email_associated": "The account has no email associated.",
+    "current_password_incorrect": "Current password incorrect.",
+    "session_expired": "Session expired. Please sign in again.",
+    "invalid_document_type": "Invalid document type",
+    "attach_document": "Attach the document file",
+    "accepted_formats": "We accept JPG, PNG, WebP or PDF",
+    "file_too_large": "File too large (max. 10 MB)",
+    "upload_failed": "Upload failed"
+  },
+  "ListingsHome": {
+    "metaTitle": "Active listings — so1kartinha",
+    "title": "Active listings",
+    "subtitle": "Travellers offering space or people looking for one — pick a side and filter by route.",
+    "kindTabsLabel": "Listing type",
+    "tabOffer": "Offering space",
+    "tabRequest": "Looking for a traveller",
+    "resultsNone": "No results",
+    "resultsOne": "1 listing",
+    "resultsMany": "{count} listings",
+    "emptyFiltered": "We couldn't find any listings matching those criteria. Try broadening your search.",
+    "emptyInitial": "No listings on this side yet. Be the first to publish.",
+    "ctaNew": "Publish listing"
+  },
+  "ListingsNew": {
+    "title": "Publish listing",
+    "subtitle": "Offer space in your luggage or look for someone heading on that route. Interested people will contact you directly through the channel you choose.",
+    "err": {
+      "originMissing": "Origin is missing",
+      "destinationMissing": "Destination is missing",
+      "departureMissing": "Departure date is missing",
+      "departureToMissing": "End-of-window date is missing",
+      "departureFuture": "Departure date must be in the future",
+      "dateRangeInvalid": "The 'to' date must be equal to or later than the 'from' date",
+      "kgInvalid": "Invalid space",
+      "kgPositive": "Space must be positive",
+      "kgMax": "Maximum 50 kg",
+      "priceInvalid": "Invalid price",
+      "pricePositive": "Price must be positive",
+      "priceMax": "Price too high",
+      "descriptionShort": "Description is too short (min. 10 characters)",
+      "descriptionLong": "Description is too long",
+      "contactMissing": "Contact is missing",
+      "notAuthenticated": "You must be signed in",
+      "invalidData": "Invalid data"
+    }
+  },
+  "ListingDetail": {
+    "back": "Back to listings",
+    "priceForTrip": "per kg",
+    "kgAvailable": "{kg} kg available",
+    "kgNeeded": "{kg} kg needed",
+    "kgShort": "{kg} kg",
+    "seekingTraveler": "Seeking traveller",
+    "viewsOne": "1 view",
+    "viewsMany": "{count} views",
+    "ownerAnonymous": "Anonymous",
+    "verifiedAria": "Verified",
+    "identityVerified": "Identity verified",
+    "identityNotVerified": "Identity not verified",
+    "yourListing": "This is your listing",
+    "yourListingHint": "Interested people will see you here.",
+    "manageInProfile": "Manage in profile",
+    "aboutTrip": "About the trip"
+  },
+  "ListingForm": {
+    "section": {
+      "kind": "Listing type",
+      "kindHint": "Are you offering space in your luggage, or looking for someone to carry something for you?",
+      "route": "Route",
+      "routeHint": "Where you're leaving from, where to, and when.",
+      "luggage": "Luggage",
+      "luggageHint": "How much space you have available and how much you charge per kg.",
+      "luggageHintRequest": "How much the package you need to send weighs.",
+      "description": "Description",
+      "descriptionHint": "Restrictions, accepted cargo type, or any other relevant detail.",
+      "contact": "Contact",
+      "contactHint": "How you'd like interested people to reach you.",
+      "photos": "Photos",
+      "photosHint": "Optional. Up to 5 images — photos of the trip, of what you can carry, etc."
+    },
+    "kind": {
+      "offer": "I'm offering space",
+      "request": "I'm looking for a traveller"
+    },
+    "kindDescription": {
+      "offer": "You have free room in your luggage on a trip you're already taking.",
+      "request": "You need someone to carry something on this route."
+    },
+    "origin": "Origin",
+    "originPlaceholder": "e.g. Lisbon",
+    "destination": "Destination",
+    "destinationPlaceholder": "e.g. São Paulo",
+    "swap": "Swap origin and destination",
+    "citySearching": "Searching…",
+    "cityNoResults": "No matches",
+    "dialCode": "Country code",
+    "phoneNumberPlaceholder": "912 345 678",
+    "datePlaceholder": "Pick a date",
+    "departureDate": "Departure date",
+    "departureDateFrom": "From",
+    "departureDateTo": "To",
+    "availableKg": "Available space (kg)",
+    "availableKgPlaceholder": "e.g. 5",
+    "neededKg": "Weight to send (kg)",
+    "neededKgPlaceholder": "e.g. 3",
+    "priceEur": "Price per kg (€)",
+    "priceEurPlaceholder": "e.g. 4",
+    "descriptionPlaceholder": "e.g. I can carry up to 5 kg, no liquids or food. I accept combined cargo if it's compact.",
+    "channel": "Channel",
+    "identifier": "Identifier",
+    "emailPlaceholder": "name@example.com",
+    "instagramPlaceholder": "@username",
+    "facebookPlaceholder": "facebook.com/username",
+    "methods": {
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "instagram": "Instagram",
+      "phone": "Phone",
+      "facebook": "Facebook"
+    },
+    "publishing": "Publishing...",
+    "publish": "Publish listing"
+  },
+  "ListingCard": {
+    "dateKg": "{date} · {kg} kg available",
+    "dateKgRequest": "{date} · {kg} kg needed",
+    "seekingTraveler": "Seeking traveller",
+    "anonymous": "Anonymous",
+    "verifiedAria": "Verified"
+  },
+  "ListingFilters": {
+    "title": "Filter listings",
+    "origin": "Origin",
+    "originPlaceholder": "Lisbon",
+    "destination": "Destination",
+    "destinationPlaceholder": "Madrid",
+    "swap": "Swap origin and destination",
+    "from": "From",
+    "to": "To",
+    "minKg": "Min. space (kg)",
+    "clear": "Clear",
+    "apply": "Apply filters"
+  },
+  "ContactButton": {
+    "labels": {
+      "whatsapp": "Contact on WhatsApp",
+      "email": "Send email",
+      "instagram": "Open on Instagram",
+      "phone": "Call",
+      "facebook": "Open on Facebook"
+    },
+    "shortLabels": {
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "instagram": "Instagram",
+      "phone": "Call",
+      "facebook": "Facebook"
+    }
+  },
+  "Admin": {
+    "metaTitle": "Backoffice — so1kartinha",
+    "nav": {
+      "backoffice": "Backoffice",
+      "dashboard": "Dashboard",
+      "verifications": "Verifications"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "subtitle": "Overview of platform status."
+    },
+    "stats": {
+      "pendingVerifications": "Pending verifications",
+      "activeListings": "Active listings",
+      "totalListings": "Listings (total)",
+      "users": "Users"
+    },
+    "queue": {
+      "title": "Verification queue",
+      "pendingOne": "There is 1 pending request to review.",
+      "pendingMany": "There are {count} pending requests to review.",
+      "empty": "No pending requests.",
+      "open": "Open queue"
+    }
+  },
+  "AdminVerifications": {
+    "metaTitle": "Verifications — Backoffice",
+    "title": "Verifications",
+    "subtitle": "Approve or reject identity verification requests.",
+    "pendingCount": "Pending ({count})",
+    "emptyPending": "No pending requests.",
+    "history": "History",
+    "noName": "No name",
+    "submittedLine": "{doc} · submitted {date}",
+    "submittedOn": "{doc} · submitted on {date}",
+    "backToQueue": "Back to queue",
+    "documentSubmitted": "Submitted document",
+    "pdfDocument": "PDF document",
+    "open": "Open",
+    "documentAlt": "Document",
+    "signedUrlError": "Could not generate a signed URL for the document.",
+    "decision": "Decision",
+    "reviewedOn": "Already reviewed on {date}",
+    "notesLabel": "Notes:",
+    "noNotes": "No notes.",
+    "notesLabelShort": "Notes",
+    "notesRequiredHint": "(required to reject)",
+    "notesPlaceholder": "e.g. photo not sharp enough; document expired...",
+    "approve": "Approve",
+    "reject": "Reject",
+    "docTypes": {
+      "national_id": "National ID Card",
+      "passport": "Passport",
+      "drivers_license": "Driver's Licence",
+      "other": "Other"
+    },
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "err": {
+      "rejectionReason": "Provide a reason for rejection (≥ 3 characters)",
+      "sessionExpired": "Session expired",
+      "noPermission": "No permission",
+      "invalidData": "Invalid data"
+    }
+  }
+}

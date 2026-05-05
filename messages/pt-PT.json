@@ -1,0 +1,545 @@
+{
+  "Navbar": {
+    "advertise": "Anunciar espaço",
+    "listings": "Anúncios",
+    "signIn": "Entrar",
+    "signUp": "Criar conta",
+    "verifiedBadge": "Verificado",
+    "myProfile": "O meu perfil",
+    "backoffice": "Backoffice",
+    "signOut": "Sair"
+  },
+  "Common": {
+    "language": "Idioma",
+    "loading": "A carregar...",
+    "portuguese": "Português",
+    "english": "English"
+  },
+  "LandingMeta": {
+    "title": "so1kartinha — O teu espaço extra na mala vale dinheiro",
+    "description": "Anuncia os quilos livres na tua mala e recebe contactos diretos de quem precisa de enviar algo para o teu destino."
+  },
+  "Hero": {
+    "badge": "Marketplace de espaço em mala",
+    "title_part1": "O teu espaço extra na mala",
+    "title_highlight": "leva morabeza a casa.",
+    "subtitle": "Tens lugar livre na mala? Procuras quem leve uma encomenda? Cá estás no sítio certo. Publicar é grátis — combinas tudo diretamente, sem intermediários.",
+    "cta_primary": "Ver anúncios",
+    "cta_secondary": "Publicar grátis",
+    "logo_alt": "so1kartinha",
+    "preview_label": "Anúncios em destaque",
+    "sample_cards": [
+      { "route": "Lisboa → Praia", "details": "15 jun · 8 kg disponíveis", "price": "4,00 €/kg" },
+      { "route": "Boston → Mindelo", "details": "22 jun · 5 kg disponíveis", "price": "5,00 €/kg" },
+      { "route": "Roterdão → Sal", "details": "30 jun · 12 kg disponíveis", "price": "3,50 €/kg" }
+    ]
+  },
+  "Culture": {
+    "eyebrow": "Tradição da diáspora",
+    "title": "A mala que liga as ilhas ao mundo",
+    "paragraphs": [
+      "Há gerações que os cabo-verdianos mandam encomendas pela mala de quem viaja — feijão e milho, queijo de cabra, grogue, mantenhas e prendas que não cabem num envelope dos correios. Quem tem espaço a mais ajuda quem precisa de mandar.",
+      "A so1kartinha digitaliza essa prática. Em vez de perguntares no grupo do WhatsApp da família ou no fim da missa, encontras aqui quem está a viajar — entre Praia, Mindelo, Sal, Lisboa, Boston, Roterdão ou Paris."
+    ],
+    "diasporaStat": {
+      "value": "~1M",
+      "label": "cabo-verdianos vivem fora de Cabo Verde — quase o dobro da população das ilhas."
+    },
+    "items": [
+      {
+        "title": "Feijão & milho",
+        "description": "Os ingredientes que a tia em São Vicente põe na mala da prima que vai a Lisboa."
+      },
+      {
+        "title": "Grogue & queijo de cabra",
+        "description": "Da ilha do Fogo direto para o jantar em Boston ou Roterdão."
+      },
+      {
+        "title": "Mantenhas & prendas",
+        "description": "Aniversário do pai, batizado da neta — encomendas que merecem chegar."
+      }
+    ]
+  },
+  "TrustStrip": {
+    "title": "O que está incluído",
+    "items": [
+      { "icon": "verified", "label": "Identidade verificada" },
+      { "icon": "contact", "label": "Contacto direto" },
+      { "icon": "photos", "label": "Até 5 fotos" },
+      { "icon": "filters", "label": "Filtros por rota e data" },
+      { "icon": "free", "label": "Publicar é grátis" }
+    ]
+  },
+  "LogoSpinner": {
+    "label": "A carregar"
+  },
+  "HowItWorks": {
+    "title": "Como funciona",
+    "subtitle": "Em três passos tens o teu anúncio ativo e a receber propostas.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Publica a tua viagem",
+        "description": "Indica a origem, destino, datas, quantos quilos tens disponíveis e o teu preço por kg. Pagas uma taxa única de publicação."
+      },
+      {
+        "number": "02",
+        "title": "Recebes contactos diretos",
+        "description": "Quem precisar de espaço na tua rota contacta-te pelo canal que escolheste — WhatsApp, email, Instagram ou telefone."
+      },
+      {
+        "number": "03",
+        "title": "Combinam tudo entre vocês",
+        "description": "Acertam os detalhes fora da app. Sem intermediários, sem comissão por transação — o dinheiro vai direto para ti."
+      }
+    ]
+  },
+  "ForWho": {
+    "title": "Para quem é?",
+    "subtitle": "Dois lados do mesmo bilhete — e da mesma comunidade.",
+    "traveler": {
+      "title": "Para quem viaja",
+      "tagline": "Vais a Cabo Verde? Vens a Portugal? Aproveita os kg que sobram.",
+      "description": "Tens quilos livres na mala e queres rentabilizá-los? Publica a tua viagem com o preço que quiseres — é grátis. Qualquer contacto que recebas é dinheiro no bolso, sem comissão.",
+      "bullets": [
+        "Publicar é grátis · sem taxas",
+        "Defines o teu preço por kg",
+        "Até 5 fotos por anúncio",
+        "Contacto direto: WhatsApp, Instagram, email ou telefone",
+        "Badge de identidade verificada"
+      ]
+    },
+    "sender": {
+      "title": "Para quem precisa de espaço",
+      "tagline": "Família a viver fora? Manda mantenhas com quem já vai a viajar.",
+      "description": "Precisas de mandar uma encomenda — feijão, queijo, prendas, roupa — e o correio é caro ou lento? Encontra alguém que já vai nessa rota e combina diretamente.",
+      "bullets": [
+        "Filtra por rota, data e kg disponíveis",
+        "Contacta o viajante no canal que ele preferir",
+        "Anúncios de viajantes com identidade verificada",
+        "Tipicamente mais barato que envio postal",
+        "Procuras tu o viajante? Publica também — é grátis"
+      ]
+    }
+  },
+  "Faq": {
+    "title": "Perguntas frequentes",
+    "subtitle": "Tudo o que precisas de saber antes de começar.",
+    "items": [
+      {
+        "q": "É seguro enviar coisas com um desconhecido?",
+        "a": "A so1kartinha é um marketplace de contactos — não garantimos nem supervisionamos as transações. Recomendamos que combines em pessoa para entregar/receber os bens, que não envies objetos de valor elevado sem acordo prévio, e que uses o bom senso. Tal como noutras plataformas peer-to-peer, a confiança constrói-se através de perfis verificados e reputação."
+      },
+      {
+        "q": "Como é que o pagamento funciona entre as partes?",
+        "a": "O pagamento entre viajante e remetente é combinado diretamente entre vocês, fora da app — Revolut, Bizum, dinheiro, transferência. A so1kartinha não processa nem retém nenhum pagamento nessa transação. A única taxa que cobramos é a de publicação do anúncio, paga pelo viajante."
+      },
+      {
+        "q": "Como é que o viajante e o remetente se contactam?",
+        "a": "O viajante escolhe os canais de contacto quando publica o anúncio — pode ser WhatsApp, email, Instagram ou telefone. Quem precisar de espaço vê esses contactos no anúncio e entra em contacto diretamente. Não há mensagens internas na plataforma."
+      },
+      {
+        "q": "O que acontece se a viagem for cancelada?",
+        "a": "Se a tua viagem for cancelada ou as datas mudarem, deves atualizar ou eliminar o teu anúncio. A taxa de publicação é paga e não é reembolsável — serve apenas para manter o anúncio ativo. Qualquer acordo com o remetente deve ser gerido diretamente entre vocês."
+      },
+      {
+        "q": "Posso anunciar uma viagem sem ter conta?",
+        "a": "Não. Para publicar um anúncio precisas de criar uma conta gratuita, o que nos permite associar o anúncio a um perfil e garantir um mínimo de responsabilidade. Ver anúncios e explorar rotas disponíveis não requer registo."
+      }
+    ]
+  },
+  "CtaFooter": {
+    "title": "Pronto para começar?",
+    "subtitle": "Publica a tua próxima viagem e começa a receber contactos hoje. Ou explora os anúncios já disponíveis.",
+    "cta_primary": "Publicar viagem",
+    "cta_secondary": "Ver anúncios",
+    "copyright": "© 2026 so1kartinha. Todos os direitos reservados.",
+    "footer_link": "Ver anúncios →"
+  },
+  "Login": {
+    "title": "Entrar",
+    "subtitle": "Bem-vindo de volta.",
+    "just_signed_up": "Conta criada. Confirma o email se for pedido e depois entra.",
+    "oauth_error": "Não foi possível autenticar. Tenta novamente.",
+    "email_label": "Email",
+    "password_label": "Password",
+    "submit": "Entrar",
+    "submitting": "A entrar...",
+    "no_account": "Não tens conta?",
+    "create_one": "Cria uma"
+  },
+  "OAuth": {
+    "or_continue_with": "Ou continua com",
+    "continue_google": "Continuar com Google",
+    "continue_facebook": "Continuar com Facebook",
+    "continue_apple": "Continuar com Apple"
+  },
+  "Signup": {
+    "title": "Criar conta",
+    "subtitle": "Anuncia espaço na mala ou contacta quem o vende.",
+    "name_label": "Nome",
+    "email_label": "Email",
+    "password_label": "Password",
+    "password_hint": "Mínimo 8 caracteres.",
+    "submit": "Criar conta",
+    "submitting": "A criar...",
+    "have_account": "Já tens conta?",
+    "sign_in": "Entra"
+  },
+  "Profile": {
+    "no_name": "Sem nome",
+    "verified": "Verificado",
+    "not_verified_title": "Conta não verificada",
+    "not_verified_description": "Verifica a tua identidade para transmitir mais confiança aos compradores.",
+    "verify_identity": "Verificar identidade",
+    "edit_profile_title": "Editar perfil",
+    "edit_profile_description": "Nome, foto, bio e contactos preferidos.",
+    "email_title": "Email",
+    "email_description": "Mudar o email da conta. Confirmação obrigatória.",
+    "password_title": "Password",
+    "password_description": "Pede a password atual antes de definir uma nova.",
+    "my_listings": "Os meus anúncios",
+    "advertise_now": "Anunciar agora",
+    "no_listings": "Ainda não tens nenhum anúncio publicado.",
+    "create_first_listing": "Criar o meu primeiro anúncio",
+    "kg_available": "{kg} kg disponíveis",
+    "kg_needed": "{kg} kg necessários",
+    "seekingTraveler": "Procura viajante",
+    "session_title": "Sessão",
+    "session_description": "Sessão iniciada como {email}",
+    "sign_out": "Sair"
+  },
+  "ProfileForm": {
+    "change_photo_title": "Alterar foto",
+    "change": "Alterar",
+    "photo_label": "Foto de perfil",
+    "photo_hint": "JPEG, PNG ou WebP · máx. 5 MB",
+    "remove_selection": "Remover seleção",
+    "name_label": "Nome de apresentação",
+    "name_placeholder": "O teu nome",
+    "bio_label": "Bio",
+    "bio_placeholder": "Conta-nos um pouco sobre ti — viajas com frequência? rotas habituais?",
+    "bio_hint": "Máx. 500 caracteres.",
+    "phone_placeholder": "912 345 678",
+    "optional": "(opcional)",
+    "contact_label": "Contacto preferido (opcional)",
+    "contact_hint": "Pré-preenche o contacto quando crias um anúncio.",
+    "channel_placeholder": "Canal",
+    "channel_whatsapp": "WhatsApp",
+    "channel_email": "Email",
+    "channel_instagram": "Instagram",
+    "channel_phone": "Telefone",
+    "channel_facebook": "Facebook",
+    "contact_value_placeholder": "Número, email ou @ do Instagram",
+    "saved_ok": "Perfil atualizado com sucesso.",
+    "save": "Guardar",
+    "saving": "A guardar…"
+  },
+  "EmailForm": {
+    "current_email_label": "Email atual",
+    "new_email_label": "Novo email",
+    "new_email_placeholder": "novo@email.com",
+    "hint": "Vais receber um link de confirmação no email novo. A alteração só fica ativa depois de confirmares.",
+    "ok_message": "Verifica o email novo para confirmares a alteração.",
+    "submit": "Mudar email",
+    "submitting": "A enviar…"
+  },
+  "PasswordForm": {
+    "current_password_label": "Password atual",
+    "new_password_label": "Nova password",
+    "new_password_hint": "Mínimo 8 caracteres.",
+    "confirm_password_label": "Confirmar nova password",
+    "ok_message": "Password atualizada com sucesso.",
+    "submit": "Mudar password",
+    "submitting": "A guardar…"
+  },
+  "Verification": {
+    "meta_title": "Verificar identidade — so1kartinha",
+    "back_to_profile": "Voltar ao perfil",
+    "title": "Verificar identidade",
+    "subtitle": "Submete um documento de identificação. Após aprovação, os teus anúncios mostram um badge de verificado.",
+    "submitted_banner": "✓ Documento submetido. Vamos rever em breve.",
+    "status_approved": "Identidade verificada",
+    "status_pending": "Em revisão",
+    "status_rejected": "Pedido rejeitado",
+    "submitted_on": "submetido a {date}",
+    "reviewed_on": "revisto a {date}",
+    "reason_label": "Motivo: ",
+    "pending_message": "Vamos analisar o teu pedido. Recebes feedback assim que estiver revisto.",
+    "approved_message_prefix": "Os teus anúncios já mostram o badge",
+    "approved_badge_word": "Verificado",
+    "approved_message_suffix": ".",
+    "submit_new": "Submeter novo documento",
+    "submit_document": "Submeter documento",
+    "doc_national_id": "Cartão de Cidadão",
+    "doc_passport": "Passaporte",
+    "doc_drivers_license": "Carta de Condução",
+    "doc_other": "Outro documento"
+  },
+  "VerificationForm": {
+    "document_type_label": "Tipo de documento",
+    "doc_national_id": "Cartão de Cidadão",
+    "doc_passport": "Passaporte",
+    "doc_drivers_license": "Carta de Condução",
+    "doc_other": "Outro",
+    "document_label": "Documento (foto ou PDF)",
+    "document_hint": "Aceitamos JPG, PNG, WebP ou PDF até 10 MB.",
+    "privacy_prefix": "O ficheiro fica num bucket privado. Só tu e um administrador podem aceder. Após aprovação, recebes o badge",
+    "verified_word": "Verificado",
+    "privacy_suffix": " nos teus anúncios.",
+    "submit": "Submeter para revisão",
+    "submitting": "A submeter..."
+  },
+  "ListingStatus": {
+    "pending_payment": "Aguarda pagamento",
+    "active": "Ativo",
+    "expired": "Expirado",
+    "cancelled": "Cancelado"
+  },
+  "AuthMessages": {
+    "invalid_email": "Email inválido",
+    "password_min_8": "A password tem de ter pelo menos 8 caracteres",
+    "name_too_short": "Nome demasiado curto",
+    "name_too_long": "Nome demasiado longo",
+    "invalid_data": "Dados inválidos",
+    "invalid_credentials": "Email ou password incorretos",
+    "name_min_2": "O nome deve ter pelo menos 2 caracteres",
+    "name_max_60": "O nome não pode ter mais de 60 caracteres",
+    "bio_max_500": "A bio não pode ter mais de 500 caracteres",
+    "contact_value_too_long": "Valor de contacto demasiado longo",
+    "contact_pair_required": "Para o contacto preferido, escolhe o canal e preenche o valor.",
+    "invalid_image_format": "Formato de imagem inválido. Usa JPEG, PNG ou WebP.",
+    "image_too_large": "A imagem não pode ter mais de 5 MB.",
+    "avatar_upload_error": "Erro ao fazer upload da imagem. Tenta novamente.",
+    "profile_save_error": "Erro ao guardar o perfil. Tenta novamente.",
+    "current_password_required": "Indica a password atual",
+    "new_password_min_8": "A nova password tem de ter pelo menos 8 caracteres",
+    "passwords_dont_match": "As passwords não coincidem",
+    "no_email_associated": "A conta não tem email associado.",
+    "current_password_incorrect": "Password atual incorreta.",
+    "session_expired": "Sessão expirou. Volta a entrar.",
+    "invalid_document_type": "Tipo de documento inválido",
+    "attach_document": "Anexa o ficheiro do documento",
+    "accepted_formats": "Aceitamos JPG, PNG, WebP ou PDF",
+    "file_too_large": "Ficheiro demasiado grande (máx. 10 MB)",
+    "upload_failed": "Falha no upload"
+  },
+  "ListingsHome": {
+    "metaTitle": "Anúncios ativos — so1kartinha",
+    "title": "Anúncios ativos",
+    "subtitle": "Viajantes disponíveis ou pessoas à procura — escolhe o lado e filtra pela tua rota.",
+    "kindTabsLabel": "Tipo de anúncio",
+    "tabOffer": "Oferecem espaço",
+    "tabRequest": "Procuram viajante",
+    "resultsNone": "Sem resultados",
+    "resultsOne": "1 anúncio",
+    "resultsMany": "{count} anúncios",
+    "emptyFiltered": "Não encontrámos anúncios com esses critérios. Tenta alargar a pesquisa.",
+    "emptyInitial": "Ainda não há anúncios neste lado. Sê o primeiro a publicar.",
+    "ctaNew": "Publicar anúncio"
+  },
+  "ListingsNew": {
+    "title": "Publicar anúncio",
+    "subtitle": "Oferece espaço na tua mala ou procura alguém que vá a essa rota. Os interessados contactam-te diretamente pelo canal que escolheres.",
+    "err": {
+      "originMissing": "Origem em falta",
+      "destinationMissing": "Destino em falta",
+      "departureMissing": "Data de partida em falta",
+      "departureToMissing": "Data de fim da janela em falta",
+      "departureFuture": "Data de partida tem de ser no futuro",
+      "dateRangeInvalid": "A data 'até' tem de ser igual ou posterior à data 'de'",
+      "kgInvalid": "Espaço inválido",
+      "kgPositive": "Espaço tem de ser positivo",
+      "kgMax": "Máximo 50 kg",
+      "priceInvalid": "Preço inválido",
+      "pricePositive": "Preço tem de ser positivo",
+      "priceMax": "Preço demasiado alto",
+      "descriptionShort": "Descrição muito curta (mín. 10 caracteres)",
+      "descriptionLong": "Descrição muito longa",
+      "contactMissing": "Contacto em falta",
+      "notAuthenticated": "Tens de estar autenticado",
+      "invalidData": "Dados inválidos"
+    }
+  },
+  "ListingDetail": {
+    "back": "Voltar aos anúncios",
+    "priceForTrip": "por kg",
+    "kgAvailable": "{kg} kg disponíveis",
+    "kgNeeded": "{kg} kg necessários",
+    "kgShort": "{kg} kg",
+    "seekingTraveler": "Procura viajante",
+    "viewsOne": "1 visualização",
+    "viewsMany": "{count} visualizações",
+    "ownerAnonymous": "Anónimo",
+    "verifiedAria": "Verificado",
+    "identityVerified": "Identidade verificada",
+    "identityNotVerified": "Identidade não verificada",
+    "yourListing": "É o teu anúncio",
+    "yourListingHint": "Os interessados vão ver-te aqui.",
+    "manageInProfile": "Gerir no perfil",
+    "aboutTrip": "Sobre a viagem"
+  },
+  "ListingForm": {
+    "section": {
+      "kind": "Tipo de anúncio",
+      "kindHint": "Estás a oferecer espaço na tua mala ou a procurar quem leve algo por ti?",
+      "route": "Trajeto",
+      "routeHint": "De onde partes, para onde, e quando.",
+      "luggage": "Bagagem",
+      "luggageHint": "Quanto espaço tens disponível e quanto pedes por kg.",
+      "luggageHintRequest": "Quanto pesa o que precisas de enviar.",
+      "description": "Descrição",
+      "descriptionHint": "Restrições, tipo de carga aceite, ou qualquer detalhe relevante.",
+      "contact": "Contacto",
+      "contactHint": "Como queres ser contactado por interessados.",
+      "photos": "Fotos",
+      "photosHint": "Opcional. Até 5 imagens — fotos da viagem, do que podes transportar, etc."
+    },
+    "kind": {
+      "offer": "Ofereço espaço",
+      "request": "Procuro viajante"
+    },
+    "kindDescription": {
+      "offer": "Tens lugar livre na mala numa viagem que vais fazer.",
+      "request": "Precisas que alguém leve algo nessa rota."
+    },
+    "origin": "Origem",
+    "originPlaceholder": "Ex: Lisboa",
+    "destination": "Destino",
+    "destinationPlaceholder": "Ex: São Paulo",
+    "swap": "Trocar origem e destino",
+    "citySearching": "A pesquisar…",
+    "cityNoResults": "Sem resultados",
+    "dialCode": "Indicativo",
+    "phoneNumberPlaceholder": "912 345 678",
+    "datePlaceholder": "Escolher data",
+    "departureDate": "Data de partida",
+    "departureDateFrom": "De",
+    "departureDateTo": "Até",
+    "availableKg": "Espaço disponível (kg)",
+    "availableKgPlaceholder": "Ex: 5",
+    "neededKg": "Peso a enviar (kg)",
+    "neededKgPlaceholder": "Ex: 3",
+    "priceEur": "Preço por kg (€)",
+    "priceEurPlaceholder": "Ex: 4",
+    "descriptionPlaceholder": "Ex: Levo até 5 kg, sem líquidos nem alimentos. Aceito carga combinada se for compacta.",
+    "channel": "Canal",
+    "identifier": "Identificador",
+    "emailPlaceholder": "nome@exemplo.com",
+    "instagramPlaceholder": "@utilizador",
+    "facebookPlaceholder": "facebook.com/utilizador",
+    "methods": {
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "instagram": "Instagram",
+      "phone": "Telefone",
+      "facebook": "Facebook"
+    },
+    "publishing": "A publicar...",
+    "publish": "Publicar anúncio"
+  },
+  "ListingCard": {
+    "dateKg": "{date} · {kg} kg disponíveis",
+    "dateKgRequest": "{date} · {kg} kg necessários",
+    "seekingTraveler": "Procura viajante",
+    "anonymous": "Anónimo",
+    "verifiedAria": "Verificado"
+  },
+  "ListingFilters": {
+    "title": "Filtrar anúncios",
+    "origin": "Origem",
+    "originPlaceholder": "Lisboa",
+    "destination": "Destino",
+    "destinationPlaceholder": "Madrid",
+    "swap": "Trocar origem e destino",
+    "from": "De",
+    "to": "Até",
+    "minKg": "Espaço mín. (kg)",
+    "clear": "Limpar",
+    "apply": "Aplicar filtros"
+  },
+  "ContactButton": {
+    "labels": {
+      "whatsapp": "Contactar por WhatsApp",
+      "email": "Enviar email",
+      "instagram": "Abrir no Instagram",
+      "phone": "Ligar",
+      "facebook": "Abrir no Facebook"
+    },
+    "shortLabels": {
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "instagram": "Instagram",
+      "phone": "Ligar",
+      "facebook": "Facebook"
+    }
+  },
+  "Admin": {
+    "metaTitle": "Backoffice — so1kartinha",
+    "nav": {
+      "backoffice": "Backoffice",
+      "dashboard": "Dashboard",
+      "verifications": "Verificações"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "subtitle": "Visão geral do estado da plataforma."
+    },
+    "stats": {
+      "pendingVerifications": "Verificações pendentes",
+      "activeListings": "Anúncios ativos",
+      "totalListings": "Anúncios (total)",
+      "users": "Utilizadores"
+    },
+    "queue": {
+      "title": "Fila de verificações",
+      "pendingOne": "Há 1 pedido pendente de revisão.",
+      "pendingMany": "Há {count} pedidos pendentes de revisão.",
+      "empty": "Sem pedidos pendentes.",
+      "open": "Abrir fila"
+    }
+  },
+  "AdminVerifications": {
+    "metaTitle": "Verificações — Backoffice",
+    "title": "Verificações",
+    "subtitle": "Aprova ou rejeita pedidos de verificação de identidade.",
+    "pendingCount": "Pendentes ({count})",
+    "emptyPending": "Sem pedidos pendentes.",
+    "history": "Histórico",
+    "noName": "Sem nome",
+    "submittedLine": "{doc} · submetido {date}",
+    "submittedOn": "{doc} · submetido a {date}",
+    "backToQueue": "Voltar à fila",
+    "documentSubmitted": "Documento submetido",
+    "pdfDocument": "Documento PDF",
+    "open": "Abrir",
+    "documentAlt": "Documento",
+    "signedUrlError": "Não foi possível gerar URL assinada para o documento.",
+    "decision": "Decisão",
+    "reviewedOn": "Já revisto a {date}",
+    "notesLabel": "Notas:",
+    "noNotes": "Sem notas.",
+    "notesLabelShort": "Notas",
+    "notesRequiredHint": "(obrigatório para rejeitar)",
+    "notesPlaceholder": "Ex: foto sem qualidade suficiente; documento expirado...",
+    "approve": "Aprovar",
+    "reject": "Rejeitar",
+    "docTypes": {
+      "national_id": "Cartão de Cidadão",
+      "passport": "Passaporte",
+      "drivers_license": "Carta de Condução",
+      "other": "Outro"
+    },
+    "status": {
+      "pending": "Pendente",
+      "approved": "Aprovado",
+      "rejected": "Rejeitado"
+    },
+    "err": {
+      "rejectionReason": "Indica o motivo da rejeição (≥ 3 caracteres)",
+      "sessionExpired": "Sessão expirou",
+      "noPermission": "Sem permissão",
+      "invalidData": "Dados inválidos"
+    }
+  }
+}

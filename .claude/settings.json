@@ -15,7 +15,23 @@
       "Bash(npx supabase:*)",
       "Bash(npx supabase@latest:*)",
       "Bash(npx shadcn:*)",
-      "Bash(npx shadcn@latest:*)"
+      "Bash(npx shadcn@latest:*)",
+      "Bash(npx --yes shadcn@latest init -d --yes)",
+      "Bash(npx --yes shadcn@latest add input label card badge dialog select textarea calendar popover sonner separator avatar dropdown-menu skeleton --yes)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3001/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3001/login)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3001/signup)",
+      "Bash(curl -s http://localhost:3001/)",
+      "Bash(2>/dev/null)",
+      "Bash(gh auth *)",
+      "Bash(gh repo *)",
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(gh repo view nevesfred/so1kartinha --json name,visibility,defaultBranchRef 2>&1)",
+      "PowerShell(\"---\")",
+      "Bash(git add *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\fredn\\.claude\\projects\\c--Users-fredn-Documents-so1kartinha\\memory"
     ]
   },
   "hooks": {
