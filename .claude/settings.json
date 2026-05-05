@@ -28,7 +28,9 @@
       "PowerShell(gh auth status 2>&1)",
       "PowerShell(gh repo view nevesfred/so1kartinha --json name,visibility,defaultBranchRef 2>&1)",
       "PowerShell(\"---\")",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git branch *)"
     ],
     "additionalDirectories": [
       "c:\\Users\\fredn\\.claude\\projects\\c--Users-fredn-Documents-so1kartinha\\memory"
